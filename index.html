@@ -1,0 +1,64 @@
+<!DOCTYPE html>	
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Frieren's Quest Log</title>
+	
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lancelot&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<main>
+	
+		<header>
+			<img src="images/frieren.png" alt="Pixel art of Frieren smiling" class="mascot">
+			<div class="header-text">
+			<h1>Quest Log</h1>
+			<p id="frieren-says"></p>
+		</header>
+	
+	
+		<form id="quest-form">
+			<div class="field">
+				<label for="quest-name">Quest</label>
+				<input type="text" id="quest-name" placeholder="Finish the project" required>
+			</div>
+			<div class="field">
+				<label for="quest-date">Deadline</label>
+				<input type="date" id="quest-date" required>
+			</div>
+			<button type="submit">Add quest</button>
+		</form>
+	
+	
+		<section>
+			<div class="list-head">
+				<h2 id="counter"></h2>
+				<button type="button" id="sort-btn" class="secondary">Sort by deadline</button>
+			</div>
+			<ul id="quest-list"></ul>
+			<p id="empty">No quest yet. Add one above.</p>
+		</section>
+		
+		<footer>
+			<p>
+				Pixel art by
+				<a href="https://x.com/noomks_choomks" target="_blank" rel="noopener">@noomks_choomks</a>
+				and
+				<a href="https://x.com/sylver_dev" target="_blank" rel="noopener">@sylver_dev</a>.
+					This is a fan project for <em>Frieren: Beyond Journey's End</em>, which belongs to its original creators.
+			</p>
+		</footer>
+	
+	</main>
+	
+	
+	<script src="script.js"></script>
+</body>
+</html>
+	
+	
